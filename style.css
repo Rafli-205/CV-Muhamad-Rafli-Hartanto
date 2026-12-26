@@ -29,3 +29,16 @@ footer{background:#101b2b;color:#93a2b1;padding:25px 0}footer p{margin:0;font-si
 @media(max-width:991px){.navbar-collapse{padding:12px 0 5px}.nav-contact{display:inline-block;margin:5px 0}.hero{padding-top:125px}.hero-copy{padding-left:12px}.portrait{width:290px;height:340px}.section{padding:82px 0}}
 @media(max-width:575px){.hero{min-height:auto;padding:120px 0 90px}.hero h1{letter-spacing:-1.8px}.hero-meta{gap:12px;flex-direction:column}.floating-chip{right:-8px;bottom:28px}.section{padding:72px 0}.section-heading{margin-bottom:34px}.info-card{padding:25px}.contact-section{padding:10px 0 65px}.contact-panel{padding:35px 25px}.contact-panel .btn{margin-top:5px}footer .container{ text-align:center}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}.reveal{opacity:1;transform:none}}
+
+
+.project-card{position:relative;display:flex;flex-direction:column;padding:29px;height:100%;min-height:330px;background:#fff;border:1px solid var(--line);border-radius:20px;box-shadow:0 10px 32px #17283c08;transition:transform .3s,border-color .3s,box-shadow .3s}
+.project-card:hover{transform:translateY(-7px);border-color:#b8dfd0;box-shadow:0 18px 42px #17283c12}
+.project-icon{width:54px;height:54px;display:grid;place-items:center;border-radius:17px;font-size:1.45rem;margin-bottom:20px}
+.project-green{background:#e8f7ef;color:#47936c}.project-orange{background:#fff2e8;color:#d58b4e}.project-blue{background:#eaf1ff;color:#4c75c9}.project-violet{background:#f0edff;color:#8068c7}.project-cyan{background:#e7f7fa;color:#4095a5}.project-pink{background:#fff0f5;color:#c46f91}.project-indigo{background:#eeefff;color:#656fc0}
+.project-meta{font-size:.68rem;font-weight:800;letter-spacing:1.5px;color:#4b927d;margin-bottom:10px}
+.project-card h3{font-size:1.12rem;line-height:1.45;font-weight:800;margin:0 0 12px;color:var(--ink)}
+.project-card p{font-size:.88rem;line-height:1.8;color:#718093;margin:0 0 20px}
+.project-tags{display:flex;flex-wrap:wrap;gap:7px;margin-top:auto}
+.project-tags span{font-size:.7rem;font-weight:700;padding:6px 10px;border-radius:30px;background:#f0f6f4;color:#4b806f}
+.projects-note{text-align:center;color:#8a96a4;font-size:.78rem;line-height:1.7;margin:28px auto 0;max-width:760px}
+.projects-note i{color:#4b927d;margin-right:5px}
