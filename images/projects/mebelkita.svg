@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+    <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#f4e8d9"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#b8895b"/><stop offset="1" stop-color="#263b4a"/></linearGradient></defs>
+    <rect width="900" height="520" rx="28" fill="url(#bg)"/>
+    <circle cx="760" cy="70" r="140" fill="#b8895b" opacity=".10"/>
+    <rect x="70" y="55" width="760" height="410" rx="22" fill="#fff" opacity=".94"/>
+    <rect x="70" y="55" width="760" height="54" rx="22" fill="#f5f6f8"/>
+    <path d="M70 88h760" stroke="#e8ebef"/>
+    <circle cx="99" cy="82" r="7" fill="#f28b82"/><circle cx="122" cy="82" r="7" fill="#fbbc04"/><circle cx="145" cy="82" r="7" fill="#34a853"/>
+    <rect x="177" y="73" width="210" height="18" rx="9" fill="#e5e9ef"/>
+    <text x="110" y="145" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#b8895b" letter-spacing="3">WEB DEVELOPMENT</text>
+    <text x="110" y="184" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#1d2935">MebelKita</text>
+    <text x="110" y="211" font-family="Arial,sans-serif" font-size="17" fill="#74808c">Furniture Catalog</text><rect x="110" y="250" width="285" height="165" rx="16" fill="#f5eee7"/>
+        <rect x="150" y="275" width="95" height="76" rx="14" fill="#b8895b" opacity=".85"/>
+        <rect x="158" y="350" width="10" height="48" rx="5" fill="#72533b"/><rect x="228" y="350" width="10" height="48" rx="5" fill="#72533b"/>
+        <rect x="260" y="290" width="90" height="60" rx="12" fill="#d8b997"/><rect x="270" y="350" width="9" height="48" fill="#72533b"/><rect x="333" y="350" width="9" height="48" fill="#72533b"/>
+        <rect x="435" y="250" width="340" height="70" rx="14" fill="#f7f8fa"/><rect x="460" y="270" width="190" height="12" rx="6" fill="#d9dee5"/><rect x="460" y="292" width="270" height="9" rx="4" fill="#e8ebef"/>
+        <rect x="435" y="340" width="160" height="75" rx="14" fill="#f7f8fa"/><rect x="615" y="340" width="160" height="75" rx="14" fill="#f7f8fa"/></svg>

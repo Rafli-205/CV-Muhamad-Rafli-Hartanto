@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 520">
+    <defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#eee8fb"/><stop offset="1" stop-color="#ffffff"/></linearGradient>
+    <linearGradient id="acc" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#8768c7"/><stop offset="1" stop-color="#263b4a"/></linearGradient></defs>
+    <rect width="900" height="520" rx="28" fill="url(#bg)"/>
+    <circle cx="760" cy="70" r="140" fill="#8768c7" opacity=".10"/>
+    <rect x="70" y="55" width="760" height="410" rx="22" fill="#fff" opacity=".94"/>
+    <rect x="70" y="55" width="760" height="54" rx="22" fill="#f5f6f8"/>
+    <path d="M70 88h760" stroke="#e8ebef"/>
+    <circle cx="99" cy="82" r="7" fill="#f28b82"/><circle cx="122" cy="82" r="7" fill="#fbbc04"/><circle cx="145" cy="82" r="7" fill="#34a853"/>
+    <rect x="177" y="73" width="210" height="18" rx="9" fill="#e5e9ef"/>
+    <text x="110" y="145" font-family="Arial,sans-serif" font-size="16" font-weight="700" fill="#8768c7" letter-spacing="3">DATA SCIENCE · NLP</text>
+    <text x="110" y="184" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#1d2935">NLP &amp; Topic Modeling</text>
+    <text x="110" y="211" font-family="Arial,sans-serif" font-size="17" fill="#74808c">Text Analytics</text><rect x="110" y="250" width="300" height="165" rx="15" fill="#f6f3fb"/><circle cx="260" cy="330" r="64" fill="#8768c7" opacity=".14"/><circle cx="260" cy="330" r="38" fill="#8768c7" opacity=".28"/><circle cx="260" cy="330" r="12" fill="#8768c7"/>
+        <g stroke="#8768c7" stroke-width="3" opacity=".7"><path d="M260 330L170 285M260 330L350 280M260 330L175 375M260 330L350 380"/></g>
+        <g fill="#fff" stroke="#8768c7" stroke-width="3"><circle cx="170" cy="285" r="12"/><circle cx="350" cy="280" r="12"/><circle cx="175" cy="375" r="12"/><circle cx="350" cy="380" r="12"/></g>
+        <rect x="440" y="250" width="335" height="48" rx="10" fill="#f6f3fb"/><rect x="460" y="268" width="180" height="9" rx="5" fill="#d5c9ea"/><rect x="440" y="310" width="335" height="48" rx="10" fill="#f6f3fb"/><rect x="460" y="328" width="245" height="9" rx="5" fill="#d5c9ea"/><rect x="440" y="370" width="335" height="45" rx="10" fill="#f6f3fb"/><rect x="460" y="388" width="140" height="9" rx="5" fill="#8768c7"/></svg>
